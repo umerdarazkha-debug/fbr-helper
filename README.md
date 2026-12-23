@@ -24,6 +24,10 @@ This is a helper, not professional advice. Check the figures before you act.
 git clone https://github.com/umerdarazkha-debug/fbr-helper ~/.claude/skills/fbr-helper
 ```
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT
